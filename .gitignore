@@ -1,0 +1,8 @@
+.benchmark-worktree/
+.venv/
+.env
+__pycache__/
+.pytest_cache/
+experiment-data/
+experiment-runs/
+*.pyc
